@@ -116,7 +116,6 @@ public class CalculatorApp {
             } else {
                 DecimalFormat df = new DecimalFormat("#,###.###############");
                 System.out.println("計算結果: " + df.format(result));
-                //★森本★船木
                 boolean endApp = false;
                 while (true) {
                     System.out.println("続けて計算しますか？ （はい / いいえ）：");
@@ -135,7 +134,6 @@ public class CalculatorApp {
                 if(endApp) {
                     break;
                 }
-                //★★★★★★★★★   
             }
         }
 
