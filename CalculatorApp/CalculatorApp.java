@@ -3,7 +3,7 @@ import java.math.RoundingMode;
 import java.text.DecimalFormat;
 import java.util.Scanner;
 public class CalculatorApp {
-    
+    // test test test
     public static  String fullHalf(String s) {
         StringBuilder sb = new StringBuilder();
         for (char c : s.toCharArray()) {
